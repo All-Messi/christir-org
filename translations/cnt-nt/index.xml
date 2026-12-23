@@ -121,11 +121,38 @@
 	{font-family:"Aptos Display";
 	panose-1:2 11 0 4 2 2 2 2 2 4;}
 @font-face
-	{font-family:Georgia;
-	panose-1:2 4 5 2 5 4 5 2 3 3;}
+	{font-family:"Songti TC";
+	panose-1:2 1 6 0 4 1 1 1 1 1;}
 @font-face
-	{font-family:"PingFang TC";
-	panose-1:2 11 4 0 0 0 0 0 0 0;}
+	{font-family:"Poppins Thin";
+	panose-1:0 0 3 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Poppins ExtraLight";
+	panose-1:0 0 3 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Poppins Light";
+	panose-1:0 0 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Poppins;
+	panose-1:0 0 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Poppins Medium";
+	panose-1:0 0 6 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Poppins SemiBold";
+	panose-1:0 0 7 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Poppins ExtraBold";
+	panose-1:0 0 9 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Poppins Black";
+	panose-1:0 0 10 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Chicago;
+	panose-1:2 11 6 4 2 2 2 2 2 4;}
 @font-face
 	{font-family:"ACADEMY ENGRAVED LET PLAIN\:1\.0";
 	panose-1:2 0 0 0 0 0 0 0 0 0;}
@@ -435,6 +462,9 @@
 @font-face
 	{font-family:Geneva;
 	panose-1:2 11 5 3 3 4 4 4 2 4;}
+@font-face
+	{font-family:Georgia;
+	panose-1:2 4 5 2 5 4 5 2 3 3;}
 @font-face
 	{font-family:"Gill Sans Light";
 	panose-1:2 11 3 2 2 1 4 2 2 3;}
@@ -1006,10 +1036,19 @@
 	{font-family:"Songti TC Light";
 	panose-1:2 1 6 0 4 1 1 1 1 1;}
 @font-face
-	{font-family:"Songti TC";
+	{font-family:STSong;
 	panose-1:2 1 6 0 4 1 1 1 1 1;}
 @font-face
-	{font-family:STSong;
+	{font-family:"Yuanti SC Light";
+	panose-1:2 1 6 0 4 1 1 1 1 1;}
+@font-face
+	{font-family:"Yuanti SC";
+	panose-1:2 1 6 0 4 1 1 1 1 1;}
+@font-face
+	{font-family:"Yuanti TC Light";
+	panose-1:2 1 6 0 4 1 1 1 1 1;}
+@font-face
+	{font-family:"Yuanti TC";
 	panose-1:2 1 6 0 4 1 1 1 1 1;}
 @font-face
 	{font-family:Sana;
@@ -1497,9 +1536,6 @@
 @font-face
 	{font-family:STZhongsong;
 	panose-1:2 1 6 0 4 1 1 1 1 1;}
-@font-face
-	{font-family:Tahoma;
-	panose-1:2 11 6 4 3 5 4 4 2 4;}
 @font-face
 	{font-family:"Microsoft Tai Le";
 	panose-1:2 11 5 2 4 2 4 2 2 3;}
@@ -3718,30 +3754,6 @@
 	{font-family:"Poor Richard";
 	panose-1:2 8 5 2 5 5 5 2 7 2;}
 @font-face
-	{font-family:"Poppins Thin";
-	panose-1:0 0 3 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Poppins ExtraLight";
-	panose-1:0 0 3 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Poppins Light";
-	panose-1:0 0 4 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:Poppins;
-	panose-1:0 0 5 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Poppins Medium";
-	panose-1:0 0 6 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Poppins SemiBold";
-	panose-1:0 0 7 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Poppins ExtraBold";
-	panose-1:0 0 9 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Poppins Black";
-	panose-1:0 0 10 0 0 0 0 0 0 0;}
-@font-face
 	{font-family:Posterama;
 	panose-1:2 11 5 4 2 2 0 2 0 0;}
 @font-face
@@ -4587,21 +4599,6 @@
 @font-face
 	{font-family:Yesteryear;
 	panose-1:3 2 8 2 4 6 7 7 8 2;}
-@font-face
-	{font-family:DFKai-SB;
-	panose-1:2 11 6 4 2 2 2 2 2 4;}
-@font-face
-	{font-family:華康粗黑體;
-	panose-1:2 11 6 4 2 2 2 2 2 4;}
-@font-face
-	{font-family:華康粗明體;
-	panose-1:2 11 6 4 2 2 2 2 2 4;}
-@font-face
-	{font-family:"\@Arial Unicode MS";
-	panose-1:2 11 6 4 2 2 2 2 2 4;}
-@font-face
-	{font-family:Chicago;
-	panose-1:2 11 6 4 2 2 2 2 2 4;}
  /* Style Definitions */
  .word-content p.MsoNormal, .word-content li.MsoNormal, .word-content div.MsoNormal
 	{margin-top:0in;
